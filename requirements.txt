@@ -1,0 +1,17 @@
+# Core LangChain framework
+langchain==0.1.16
+
+# Google Gemini integration with LangChain
+langchain-google-genai==0.0.11
+google-generativeai==0.3.2
+
+# Sentence embeddings for resume–job matching
+sentence-transformers==2.2.2
+torch>=1.13.0
+
+# SQLite is built into Python, no install needed
+# But pandas is useful later for analytics
+pandas==2.2.1
+
+# Optional: for environment variable management (API keys)
+python-dotenv==1.0.1
